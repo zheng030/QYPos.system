@@ -20,8 +20,8 @@ export const firebaseConfig = {
 }
 
 export const SYSTEM_PASSWORD = {
-  passwordSalt: 'JfQ2P/jVlbY9HZW2dyJJ8A==',
-  passwordHash: 'B4xRSlbbNDSdB/944ssKtHHfi9ckFD6lBhjwPQDvWM8=',
+  passwordSalt: '6UrgFSa+8rpqB+7zYNZISQ==',
+  passwordHash: 'VyX7qAoMKFwNi7Q4+O7ibXqD0N+r6pBBvpdZkKpPebs=',
 }
 
 export const tables = [
